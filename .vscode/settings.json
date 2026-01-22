@@ -1,0 +1,8 @@
+{
+    "powershell.integratedConsole.startInBackground": true,
+    "powershell.buttons.showPanelMovementButtons": true,
+    "editor.defaultFormatter": "ironmansoftware.powershellprotools",
+    "workbench.colorTheme": "Monokai Dimmed",
+    "editor.inlayHints.fontSize": 1,
+    "editor.fontSize": 16
+}
