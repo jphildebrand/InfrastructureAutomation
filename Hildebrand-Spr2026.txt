@@ -16,105 +16,9 @@ CPU0     Intel(R) Xeon(R) Gold 5215 CPU @ 2.50GHz          2494
 
 === 3. IP Address Configuration ===
 
-IPAddress                                 IPSubnet            DefaultIPGat
-                                                              eway        
----------                                 --------            ------------
-{192.168.95.10, fe80::d236:5130:ca5b:ab1} {255.255.255.0, 64} {192.168....
-
-
-
-=== 4. DNS Client Server Address ===
-
-ServerAddresses                                       
----------------                                       
-{127.0.0.1}                                           
-{::1}                                                 
-{}                                                    
-{fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
-
-
-
-=== 5. System Memory ===
-
-CapacityGB
-----------
-         8
-
-
-
-=== 6. C: Drive Free Space ===
-
-FreeSpaceGB
------------
-      48.17
-
-
-
-=== 7. Last Boot Time ===
-
-CSName LastBootUpTime      
------- --------------      
-DC1    5/3/2026 11:00:14 AM
-
-
-
-=== 8. Last User Login ===
-
-Name          LastLogon           
-----          ---------           
-Administrator 5/3/2026 12:36:07 PM
-Guest                             
-krbtgt                            
-DC1$          5/3/2026 12:00:29 PM
-WIN11-CLIENT$ 5/3/2026 1:00:32 PM 
-
-
-
-=== 9. User Accounts ===
-
-Name         
-----         
-Administrator
-Guest        
-krbtgt       
-DC1$         
-WIN11-CLIENT$
-
-
-
-=== 10. Installed Applications ===
-
-DisplayName                 Publisher             DisplayVersion
------------                 ---------             --------------
-Microsoft Edge              Microsoft Corporation 147.0.3912.98 
-QEMU guest agent            RedHat                109.1.0       
-SPICE Guest Tools 0.141     The SPICE Project     0.141         
-Virtio-win-driver-installer Red Hat, Inc.         0.1.271       
-
-
-
-=== 1. Operating System ===
-
-Caption                                  BuildNumber Version   
--------                                  ----------- -------   
-Microsoft Windows Server 2022 Datacenter 20348       10.0.20348
-
-
-
-=== 2. Processor ===
-
-DeviceID Name                                     MaxClockSpeed
--------- ----                                     -------------
-CPU0     Intel(R) Xeon(R) Gold 5215 CPU @ 2.50GHz          2494
-
-
-
-=== 3. IP Address Configuration ===
-
-IPAddress                                 IPSubnet            DefaultIPGat
-                                                              eway        
----------                                 --------            ------------
-{192.168.95.20, fe80::e4f:a4ee:66cf:daa8} {255.255.255.0, 64} {192.168....
+IPAddress                                 IPSubnet            DefaultIPGateway DHCPEnabled
+---------                                 --------            ---------------- -----------
+{192.168.95.20, fe80::e4f:a4ee:66cf:daa8} {255.255.255.0, 64} {192.168.95.254}       False
 
 
 
@@ -141,7 +45,7 @@ CapacityGB
 
 FreeSpaceGB
 -----------
-      48.89
+      48.87
 
 
 
@@ -149,7 +53,7 @@ FreeSpaceGB
 
 CSName  LastBootUpTime      
 ------  --------------      
-SERVER1 5/3/2026 11:00:14 AM
+SERVER1 5/21/2026 9:23:37 AM
 
 
 
@@ -179,111 +83,10 @@ WDAGUtilityAccount
 
 DisplayName                 Publisher             DisplayVersion
 -----------                 ---------             --------------
-Microsoft Edge              Microsoft Corporation 147.0.3912.98 
+Microsoft Edge              Microsoft Corporation 148.0.3967.70 
 QEMU guest agent            RedHat                109.1.0       
 SPICE Guest Tools 0.141     The SPICE Project     0.141         
 Virtio-win-driver-installer Red Hat, Inc.         0.1.271       
-
-
-
-=== 1. Operating System ===
-
-Caption                            BuildNumber Version   
--------                            ----------- -------   
-Microsoft Windows 11 Pro Education 26100       10.0.26100
-
-
-
-=== 2. Processor ===
-
-DeviceID Name                                     MaxClockSpeed
--------- ----                                     -------------
-CPU0     Intel(R) Xeon(R) Gold 5215 CPU @ 2.50GHz          2494
-
-
-
-=== 3. IP Address Configuration ===
-
-IPAddress                                   IPSubnet            DefaultIPG
-                                                                ateway    
----------                                   --------            ----------
-{192.168.95.130, fe80::ff9a:8f4b:6674:a0fd} {255.255.255.0, 64} {192.16...
-
-
-
-=== 4. DNS Client Server Address ===
-
-ServerAddresses                                       
----------------                                       
-{192.168.95.10, 8.8.8.8}                              
-{}                                                    
-{}                                                    
-{fec0:0:0:ffff::1, fec0:0:0:ffff::2, fec0:0:0:ffff::3}
-
-
-
-=== 5. System Memory ===
-
-CapacityGB
-----------
-        12
-
-
-
-=== 6. C: Drive Free Space ===
-
-FreeSpaceGB
------------
-      26.59
-
-
-
-=== 7. Last Boot Time ===
-
-CSName       LastBootUpTime      
-------       --------------      
-WIN11-CLIENT 5/3/2026 11:00:46 AM
-
-
-
-=== 8. Last User Login ===
-
-Name               LastLogon          
-----               ---------          
-Administrator                         
-DefaultAccount                        
-Guest                                 
-student            8/5/2025 5:04:16 PM
-WDAGUtilityAccount                    
-
-
-
-=== 9. User Accounts ===
-
-Name              
-----              
-Administrator     
-DefaultAccount    
-Guest             
-student           
-WDAGUtilityAccount
-
-
-
-=== 10. Installed Applications ===
-
-DisplayName                     Publisher                     DisplayVersi
-                                                              on          
------------                     ---------                     ------------
-Copilot                         Microsoft Corporation         147.0.391...
-Git                             The Git Development Community 2.50.1      
-Microsoft Edge                  Microsoft Corporation         147.0.391...
-Microsoft Edge WebView2 Runtime Microsoft Corporation         147.0.391...
-Microsoft Visual Studio Code    Microsoft Corporation         1.109.2     
-PowerShell 7-x64                Microsoft Corporation         7.5.4.0     
-QEMU guest agent                RedHat                        109.1.0     
-SPICE Guest Tools 0.141         The SPICE Project             0.141       
-Virtio-win-driver-installer     Red Hat, Inc.                 0.1.271     
 
 
 
